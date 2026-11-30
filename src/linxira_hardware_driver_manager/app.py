@@ -46,6 +46,7 @@ def main(argv: list[str] | None = None) -> int:
 
     application = QApplication(sys.argv[:1])
     application.setApplicationName("Linxira Hardware and Driver Manager")
+    application.setDesktopFileName("org.linxira.HardwareDriverManager")
     application.setOrganizationName("Linxira OS")
     window = MainWindow(report)
     window.show()

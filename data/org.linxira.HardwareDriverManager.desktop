@@ -4,6 +4,7 @@ Name=Linxira Hardware and Driver Manager
 Comment=Review hardware, drivers, kernels, and fixed policy plans
 Exec=/usr/bin/linxira-hardware-driver-manager
 Icon=linxira-hwd-detector
+StartupWMClass=linxira-hardware-driver-manager
 Terminal=false
 Categories=Settings;HardwareSettings;
 Keywords=hardware;drivers;graphics;kernel;dkms;
